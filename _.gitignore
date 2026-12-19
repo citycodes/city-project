@@ -1,0 +1,30 @@
+# Vaults, keys and secrets
+*.kdbx
+*.vault
+vault/
+*.key
+*.pem
+.env
+secrets/
+tokens/
+
+# Exported password files
+passwords*.csv
+*export*.csv
+
+# AI models and large files
+models/
+*.gguf
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
